@@ -737,11 +737,15 @@ This project is developed as part of an academic initiative for:
 
 This project is developed and maintained by a dedicated team of developers:
 
+-**[Md. Zahidul Islam Tomal]** - Project manager.
+  -GitHub: [@tomalalalala](https://github.com/tomalalalala).
+  
 - **[Arman Kabir]** - Frontend Developer & UI/UX Designer
   - GitHub: [@Armankabirr](https://github.com/Armankabirr)
   
 - **[Nayeem]** - Full Stack Developer
   - GitHub: [@paradox-99](https://github.com/paradox-99)
+
 
 ### Contributing
 
