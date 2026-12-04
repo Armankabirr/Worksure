@@ -737,8 +737,8 @@ This project is developed as part of an academic initiative for:
 
 This project is developed and maintained by a dedicated team of developers:
 
--**[Md. Zahidul Islam Tomal]** - Project manager.
-  -GitHub: [@tomalalalala](https://github.com/tomalalalala).
+- **[Md. Zahidul Islam Tomal]** - Project Manager
+  - GitHub: [@tomalalalala](https://github.com/tomalalalala)
   
 - **[Arman Kabir]** - Frontend Developer & UI/UX Designer
   - GitHub: [@Armankabirr](https://github.com/Armankabirr)
